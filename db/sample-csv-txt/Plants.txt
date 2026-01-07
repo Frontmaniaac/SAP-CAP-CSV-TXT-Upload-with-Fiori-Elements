@@ -1,0 +1,7 @@
+Name,Species,LightRequirement,WateringInterval,Difficulty
+Monstera,Monstera deliciosa,Bright indirect light,7,Easy
+Ficus,Ficus elastica,Bright indirect light,10,Medium
+Snake Plant,Sansevieria trifasciata,Low to bright light,14,Easy
+Peace Lily,Spathiphyllum,Medium light,5,Medium
+Calathea,Calathea ornata,Low indirect light,4,Hard
+Dieffenbachia,Dieffenbachia seguine,Bright indirect light,7,Medium
