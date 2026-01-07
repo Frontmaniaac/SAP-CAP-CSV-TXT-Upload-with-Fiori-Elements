@@ -11,10 +11,14 @@
     "cds-plugin-ui5": "^0.13.0"
   },
   "scripts": {
-    "start": "cds-serve"
+    "start": "cds-serve",
+    "watch-houseplant-view": "cds watch --open houseplantview/index.html?sap-ui-xx-viewCache=false --livereload false"
   },
   "private": true,
   "workspaces": [
     "app/*"
+  ],
+  "sapux": [
+    "app/houseplant-view"
   ]
 }
