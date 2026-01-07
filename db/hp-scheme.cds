@@ -9,3 +9,14 @@ entity HousePlants : cuid {
     wateringInterval : Integer;
     difficulty       : String(20);
 }
+
+entity Files : cuid {
+    fileName    : String(260);
+    fileType    : String      @Core.IsMediaType;
+    fileContent : LargeBinary @Core.MediaType                  : fileType
+                              @Core.ContentDisposition.Filename: fileName
+                              @Core.AcceptableMediaTypes       : [
+        'text/plain',
+        'text/csv'
+    ]
+}

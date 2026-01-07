@@ -12,13 +12,15 @@
   },
   "scripts": {
     "start": "cds-serve",
-    "watch-houseplant-view": "cds watch --open houseplantview/index.html?sap-ui-xx-viewCache=false --livereload false"
+    "watch-houseplant-view": "cds watch --open houseplantview/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-file-import": "cds watch --open fileimport/index.html?sap-ui-xx-viewCache=false --livereload false"
   },
   "private": true,
   "workspaces": [
     "app/*"
   ],
   "sapux": [
-    "app/houseplant-view"
+    "app/houseplant-view",
+    "app/file-import"
   ]
 }
